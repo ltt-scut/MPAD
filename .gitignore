@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+backbones/weights/
+*.pth
+*.pt
+*.ckpt
